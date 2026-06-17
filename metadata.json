@@ -1,0 +1,6 @@
+{
+  "name": "Care Taker Jaipur Centre",
+  "description": "Premium Home Healthcare Excellence in Jaipur. Compassionate home nursing, elderly care, post-surgery assistance, and patient attendance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
